@@ -1,0 +1,143 @@
+{
+    "platform": "Steerplan",
+    "data_classification": "Synthetic",
+    "account_id": "ACC001",
+    "reporting_month": "2026-11",
+    "currency": "GBP",
+    "monthly_financial_summary": {
+        "account_id": "ACC001",
+        "currency": "GBP",
+        "transaction_month": "2026-11",
+        "total_income": "4498.00",
+        "total_expenses": "3943.35",
+        "net_cashflow": "554.65",
+        "transaction_count": 67,
+        "income_less_expenses": "554.65",
+        "savings_rate_percentage": "12.33"
+    },
+    "latest_booked_balance": {
+        "account_id": "ACC001",
+        "balance_type": "BOOKED",
+        "balance_amount": "5032.96",
+        "currency": "GBP",
+        "balance_timestamp": "2026-11-30 23:59:59",
+        "ingestion_timestamp": "2026-12-06 13:16:18.831606"
+    },
+    "spending_breakdown": [
+        {
+            "account_id": "ACC001",
+            "currency": "GBP",
+            "transaction_month": "2026-11",
+            "category": "Shopping",
+            "total_spending": "1172.31",
+            "transaction_count": 14
+        },
+        {
+            "account_id": "ACC001",
+            "currency": "GBP",
+            "transaction_month": "2026-11",
+            "category": "Housing",
+            "total_spending": "950.00",
+            "transaction_count": 1
+        },
+        {
+            "account_id": "ACC001",
+            "currency": "GBP",
+            "transaction_month": "2026-11",
+            "category": "Transport",
+            "total_spending": "755.25",
+            "transaction_count": 24
+        },
+        {
+            "account_id": "ACC001",
+            "currency": "GBP",
+            "transaction_month": "2026-11",
+            "category": "Groceries",
+            "total_spending": "674.52",
+            "transaction_count": 8
+        },
+        {
+            "account_id": "ACC001",
+            "currency": "GBP",
+            "transaction_month": "2026-11",
+            "category": "Food and Dining",
+            "total_spending": "149.21",
+            "transaction_count": 11
+        },
+        {
+            "account_id": "ACC001",
+            "currency": "GBP",
+            "transaction_month": "2026-11",
+            "category": "Utilities",
+            "total_spending": "120.00",
+            "transaction_count": 2
+        },
+        {
+            "account_id": "ACC001",
+            "currency": "GBP",
+            "transaction_month": "2026-11",
+            "category": "Health and Lifestyle",
+            "total_spending": "97.08",
+            "transaction_count": 4
+        },
+        {
+            "account_id": "ACC001",
+            "currency": "GBP",
+            "transaction_month": "2026-11",
+            "category": "Subscriptions",
+            "total_spending": "24.98",
+            "transaction_count": 2
+        }
+    ],
+    "estimated_upcoming_expenses": [
+        {
+            "account_id": "ACC001",
+            "currency": "GBP",
+            "description": "Monthly Rent",
+            "estimated_amount": "950.00",
+            "estimated_next_payment_date": "2026-12-02"
+        },
+        {
+            "account_id": "ACC001",
+            "currency": "GBP",
+            "description": "Netflix Subscription",
+            "estimated_amount": "12.99",
+            "estimated_next_payment_date": "2026-12-05"
+        },
+        {
+            "account_id": "ACC001",
+            "currency": "GBP",
+            "description": "Spotify Subscription",
+            "estimated_amount": "11.99",
+            "estimated_next_payment_date": "2026-12-08"
+        },
+        {
+            "account_id": "ACC001",
+            "currency": "GBP",
+            "description": "Broadband Bill",
+            "estimated_amount": "35.00",
+            "estimated_next_payment_date": "2026-12-10"
+        },
+        {
+            "account_id": "ACC001",
+            "currency": "GBP",
+            "description": "Electricity Bill",
+            "estimated_amount": "85.00",
+            "estimated_next_payment_date": "2026-12-12"
+        },
+        {
+            "account_id": "ACC001",
+            "currency": "GBP",
+            "description": "Gym Membership",
+            "estimated_amount": "29.99",
+            "estimated_next_payment_date": "2026-12-15"
+        }
+    ],
+    "grounding_instructions": [
+        "Use only the supplied financial data.",
+        "Do not invent transactions or balances.",
+        "Treat upcoming payments as estimates.",
+        "Clearly communicate missing information.",
+        "Distinguish financial information from advice."
+    ]
+}

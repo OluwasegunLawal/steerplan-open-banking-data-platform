@@ -1,0 +1,6 @@
+account_id,opening_balance,calculated_net_cashflow,balance_amount,expected_balance,balance_difference
+ACC001,5000.00,32.96,5032.96,5032.96,0.00
+ACC002,5000.00,-267.29,4732.71,4732.71,0.00
+ACC003,5000.00,156.65,5156.65,5156.65,0.00
+ACC004,5000.00,711.19,5711.19,5711.19,0.00
+ACC005,5000.00,1500.00,6500.00,6500.00,0.00

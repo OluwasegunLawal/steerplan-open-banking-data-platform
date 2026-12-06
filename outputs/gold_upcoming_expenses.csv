@@ -1,0 +1,25 @@
+account_id,currency,description,estimated_amount,estimated_next_payment_date
+ACC001,GBP,Broadband Bill,35.00,2026-12-10
+ACC001,GBP,Electricity Bill,85.00,2026-12-12
+ACC001,GBP,Gym Membership,29.99,2026-12-15
+ACC001,GBP,Monthly Rent,950.00,2026-12-02
+ACC001,GBP,Netflix Subscription,12.99,2026-12-05
+ACC001,GBP,Spotify Subscription,11.99,2026-12-08
+ACC002,GBP,Broadband Bill,35.00,2026-12-10
+ACC002,GBP,Electricity Bill,85.00,2026-12-12
+ACC002,GBP,Gym Membership,29.99,2026-12-15
+ACC002,GBP,Monthly Rent,950.00,2026-12-02
+ACC002,GBP,Netflix Subscription,12.99,2026-12-05
+ACC002,GBP,Spotify Subscription,11.99,2026-12-08
+ACC003,GBP,Broadband Bill,35.00,2026-12-10
+ACC003,GBP,Electricity Bill,85.00,2026-12-12
+ACC003,GBP,Gym Membership,29.99,2026-12-15
+ACC003,GBP,Monthly Rent,950.00,2026-12-02
+ACC003,GBP,Netflix Subscription,12.99,2026-12-05
+ACC003,GBP,Spotify Subscription,11.99,2026-12-08
+ACC004,GBP,Broadband Bill,35.00,2026-12-10
+ACC004,GBP,Electricity Bill,85.00,2026-12-12
+ACC004,GBP,Gym Membership,29.99,2026-12-15
+ACC004,GBP,Monthly Rent,950.00,2026-12-02
+ACC004,GBP,Netflix Subscription,12.99,2026-12-05
+ACC004,GBP,Spotify Subscription,11.99,2026-12-08

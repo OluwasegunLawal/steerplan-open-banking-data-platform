@@ -1,0 +1,8 @@
+validation_check,failed_records,status
+Duplicate source transactions,0,PASS
+Missing mandatory transaction fields,0,PASS
+Transactions without valid accounts,0,PASS
+Unexpected transaction currency,0,PASS
+Bronze to Silver record count difference,0,PASS
+Synthetic account balance reconciliation,0,PASS
+Silver to Gold financial reconciliation,0,PASS
