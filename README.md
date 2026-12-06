@@ -2,7 +2,7 @@
 
 **Published Technical Article:** [Behind Steerplan: Engineering Smarter Personal Finance with Open Banking and AI](https://steerplan.ai/blog/behind-steerplan-the-data-engineering-under-a-personal-finance-app)
 
-*Author: Oluwasegun Lawal | Published: 8 November 2026*
+*Author: Oluwasegun Lawal | Published: 14 August 2026*
 
 ## Project Overview
 
