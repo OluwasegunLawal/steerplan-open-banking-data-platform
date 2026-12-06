@@ -1,2 +1,73 @@
-# steerplan-open-banking-data-platform
-End-to-end Open Banking data engineering and AI-powered financial intelligence using Microsoft Fabric, Python, PySpark and PostgreSQL.
+# Steerplan – Open Banking Data Engineering & AI-Powered Financial Intelligence
+
+## Project Overview
+
+Steerplan is a digital financial technology platform designed to help users understand their financial activities, monitor spending and make informed financial decisions through Open Banking and AI-powered financial intelligence.
+
+This repository provides a technical demonstration of the data engineering processes and architectural approaches I contribute to at Steerplan.
+
+## My Technical Contribution
+
+As a Data Engineer at Steerplan, my contributions include:
+
+- Integrating Open Banking financial data through Yapily APIs.
+- Developing data ingestion and transformation processes.
+- Structuring financial transaction data using PostgreSQL.
+- Leveraging Microsoft Fabric, Python and PySpark for data processing and analytics.
+- Developing financial datasets to support spending analysis and upcoming expense insights.
+- Preparing structured financial context to support AI-powered financial assistance.
+- Implementing data validation and quality checks.
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Yapily API | Open Banking integration |
+| Python | API ingestion and data processing |
+| PostgreSQL | Financial data storage |
+| Microsoft Fabric | Data engineering and analytics |
+| PySpark | Data cleansing and transformation |
+| SQL | Financial data modelling and aggregation |
+| AI / LLM | Context-aware financial intelligence |
+
+## End-to-End Data Engineering Workflow
+
+The demonstration will cover the following stages:
+
+1. Open Banking data extraction.
+2. Financial transaction ingestion.
+3. Raw data storage.
+4. Data cleansing and standardisation.
+5. Transaction categorisation and transformation.
+6. Financial data modelling and aggregation.
+7. Spending analytics and upcoming expense insights.
+8. Structured financial context for AI-powered assistance.
+
+## Project Objectives
+
+- Demonstrate the integration of Open Banking and modern data engineering technologies.
+- Illustrate how raw financial transactions can be transformed into meaningful financial insights.
+- Demonstrate the role of data engineering in supporting AI-powered financial products.
+- Document my technical contributions and the engineering principles behind the solution.
+
+## Data Privacy and Security
+
+This repository is a non-production technical demonstration using synthetic financial data and sanitised code to illustrate the engineering processes undertaken at Steerplan.
+
+No real customer information, production credentials, bearer tokens, confidential financial records or proprietary production source code are included.
+
+The demonstration is intended to explain the technical workflow without compromising customer privacy or commercial confidentiality.
+
+## Project Status
+
+Technical demonstration under development.
+
+## Author
+
+**Oluwasegun Lawal**
+
+Data Engineer | Microsoft Fabric | Open Banking | Financial Data Engineering | AI-Powered Analytics
+
+## Product Website
+
+https://steerplan.ai
