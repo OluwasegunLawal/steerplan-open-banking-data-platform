@@ -30,6 +30,25 @@ As a Data Engineer at Steerplan, my contributions include:
 | SQL | Financial data modelling and aggregation |
 | AI / LLM | Context-aware financial intelligence |
 
+## System Architecture
+
+The data engineering workflow integrates Open Banking APIs with PostgreSQL and Microsoft Fabric to transform financial transactions into actionable financial intelligence.
+
+```mermaid
+flowchart TD
+    A[UK Banking Institutions] --> B[Yapily Open Banking API]
+    B --> C[Python API Ingestion]
+    C --> D[(PostgreSQL Database)]
+    D --> E[Microsoft Fabric]
+    E --> F[PySpark and SQL Transformations]
+    F --> G[Financial Intelligence Layer]
+    G --> H[Steerplan User Dashboard]
+    G --> I[AI Financial Assistant]
+```
+
+The public demonstration uses synthetic financial data to illustrate the production workflow without exposing confidential information or customer records.
+
+
 ## End-to-End Data Engineering Workflow
 
 The demonstration will cover the following stages:
