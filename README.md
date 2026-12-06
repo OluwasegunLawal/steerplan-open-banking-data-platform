@@ -90,3 +90,32 @@ Data Engineer | Microsoft Fabric | Open Banking | Financial Data Engineering | A
 ## Product Website
 
 https://steerplan.ai
+
+
+
+
+
+
+
+## Financial Analytics and Visualisation
+
+The following visualisations demonstrate how raw financial transactions can be transformed into actionable financial insights using PySpark and a medallion data architecture.
+
+### Monthly Income vs Expenditure
+
+![Monthly Income vs Expenditure](outputs/monthly_income_vs_expenses.png)
+
+### Spending by Category
+
+![Spending by Category](outputs/spending_by_category.png)
+
+## Reproducible Technical Demonstration
+
+- [Executed Google Colab Notebook](notebooks/Steerplan_Open_Banking_Demonstration.ipynb)
+- [Generated Financial Datasets and Outputs](outputs/)
+- [Data Quality Validation Results](outputs/data_quality_results.csv)
+- [Financial Reconciliation Results](outputs/financial_reconciliation.csv)
+- [AI Financial Context](outputs/ai_financial_context.json)
+
+All demonstration outputs use synthetic financial data to protect customer privacy and confidential production information. This AI-assisted demonstration is not the original production implementation.
+
