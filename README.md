@@ -1,6 +1,9 @@
 # Steerplan – Open Banking Data Engineering & AI-Powered Financial Intelligence
 
-https://steerplan.ai/blog/behind-steerplan-the-data-engineering-under-a-personal-finance-app
+**Published Technical Article:** [Behind Steerplan: Engineering Smarter Personal Finance with Open Banking and AI](https://steerplan.ai/blog/behind-steerplan-the-data-engineering-under-a-personal-finance-app)
+
+*Author: Oluwasegun Lawal | Published: 8 November 2026*
+
 ## Project Overview
 
 Steerplan is a digital financial technology platform designed to help users understand their financial activities, monitor spending and make informed financial decisions through Open Banking and AI-powered financial intelligence.
